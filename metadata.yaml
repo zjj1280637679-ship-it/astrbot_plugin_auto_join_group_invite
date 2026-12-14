@@ -1,0 +1,15 @@
+name: astrbot_plugin_auto_join_group_invite
+display_name: "邀我我就进"
+desc: 自动同意管理员发起的 QQ 进群邀请（支持实时 request.group.invite 事件 + 管理员私聊结构化邀请卡片双通道兜底，零 LLM 工具占用）。
+version: "1.1.0"
+author: "zjj1280637679-ship-it"
+repo: "https://github.com/zjj1280637679-ship-it/astrbot_plugin_auto_join_group_invite"
+astrbot_version: ">=4.29.4"
+support_platforms:
+  - aiocqhttp
+tags:
+  - qq
+  - napcat
+  - group
+  - invite
+  - automation

@@ -1,0 +1,39 @@
+{
+  "enabled": {
+    "description": "【总闸】自动同意管理员进群邀请",
+    "hint": "零 LLM 工具占用：管理员拉群自动秒过，非管理员邀请自动拦截。",
+    "obvious_hint": true,
+    "type": "bool",
+    "default": true
+  },
+  "extra_inviter_qqs": {
+    "description": "【白名单】额外信任的邀群 QQ 号",
+    "hint": "除 AstrBot admins_id 外额外放行的 QQ 号，多个用英文逗号分隔。",
+    "type": "string",
+    "default": ""
+  },
+  "notify_inviter_on_approve": {
+    "description": "【通知】进群后私聊回执邀请人",
+    "hint": "自动通过进群邀请后，给发起邀请的管理员发一条简明确认消息。",
+    "type": "bool",
+    "default": true
+  },
+  "notify_owner_on_non_admin_invite": {
+    "description": "【通知】非管理员邀群时告警主人",
+    "hint": "拦截非管理员邀请，并私聊通知首位管理员（附一键 /同意进群 命令）。",
+    "type": "bool",
+    "default": true
+  },
+  "handle_private_invite_card_fallback": {
+    "description": "【兜底】监听管理员私聊群邀请卡片",
+    "hint": "收不到实时 request.group.invite 时，通过私聊邀请卡片自动查询系统消息兜底通过。",
+    "type": "bool",
+    "default": true
+  },
+  "stop_event_on_invite_card": {
+    "description": "【兜底】拦截已处理的邀请卡片文本",
+    "hint": "避免主模型把已处理的群邀请 JSON 卡片误当普通聊天去回复。",
+    "type": "bool",
+    "default": true
+  }
+}
